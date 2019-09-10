@@ -41,7 +41,7 @@ haberse iniciado, se aplicarán los siguientes porcentajes sobre el precio orig
 En casos de alta probabilidad de paralización, contactaremos contigo para intentar evitar o minimizar su impacto. Si no fuese posible evitar la paralización, procederemos a aplicar los siguientes cargos extra:
 
 ![](Screen_Shot_2019-06-05_at_18-0350c6f2-9f3e-49f2-b1c5-0241139b6afc.04.55.png)
-
+![](https://www.google.ru/logo.png)
 **¿Dónde puedo encontrar los términos y condiciones sobre cancelaciones, paralizaciones o extra costes?**
 Nuestros términos y condiciones están recogidos en el siguiente enlace
 
