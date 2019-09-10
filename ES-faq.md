@@ -27,7 +27,11 @@ Sí. Cuando estés creando un nuevo envío, pulsa el botón "Añadir otra carga 
 
 **¿Puedo modificar los detalles de un envío después de haberlo creado?**
 
-Desde Ontruck solo podrás añadir la referencia interna a un envío. Si necesitas hacer otras modificaciones en el envío, escríbenos un correo a ops@ontruck.com y lo gestionaremos con la mayor brevedad posible. 
+Desde Ontruck solo podrás añadir la referencia interna a un envío. Si necesitas hacer otras modificaciones en el envío, escríbenos un correo a [ops@ontruck.co](ops@ontruck.co) y lo gestionaremos con la mayor brevedad posible. 
+
+[link text](http://dev.nodeca.com)
+
+[link with title](http://nodeca.github.io/pica/demo/ &quot;title text!&quot;)
 
 **¿Cómo puedo cancelar un envío y qué coste tiene?**
 
