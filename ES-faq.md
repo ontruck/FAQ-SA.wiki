@@ -6,6 +6,8 @@ Sí, desde la sección "Tu cuenta" **puedes enviar invitaciones a tus compañero
 
 Sí. Desde "Tu Cuenta", selecciona "Contactos". Desde ahí puedes editar o eliminar la información de cualquiera de tus contactos. 
 
+![](https://www.google.ru/logo.png)
+![logo](https://www.google.ru/logo.png)
 **¿Puedo incluir o editar mi referencia interna en un envío?**
 
 Sí. Haz click en cualquier envío para acceder a los detalles. En el apartado "Opciones Adicionales" haz click en "Añade tu referencia interna para este envío". Asegúrate de pulsar "Guardar" para que la referencia interna quede registrada. 
@@ -41,7 +43,7 @@ haberse iniciado, se aplicarán los siguientes porcentajes sobre el precio orig
 En casos de alta probabilidad de paralización, contactaremos contigo para intentar evitar o minimizar su impacto. Si no fuese posible evitar la paralización, procederemos a aplicar los siguientes cargos extra:
 
 ![](Screen_Shot_2019-06-05_at_18-0350c6f2-9f3e-49f2-b1c5-0241139b6afc.04.55.png)
-![](https://www.google.ru/logo.png)
+
 **¿Dónde puedo encontrar los términos y condiciones sobre cancelaciones, paralizaciones o extra costes?**
 Nuestros términos y condiciones están recogidos en el siguiente enlace
 
