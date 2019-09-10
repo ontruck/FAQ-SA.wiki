@@ -5,6 +5,16 @@ Sí, desde la sección "Tu cuenta" **puedes enviar invitaciones a tus compañero
 **¿Puedo editar o eliminar una dirección de contactos? (teléfono, dirección de puntos de recogida o descarga, etc.)**
 
 Sí. Desde "Tu Cuenta", selecciona "Contactos". Desde ahí puedes editar o eliminar la información de cualquiera de tus contactos. 
+![Minion](https://octodex.github.com/images/minion.png)
+![Stormtroopocat](https://octodex.github.com/images/stormtroopocat.jpg &quot;The Stormtroopocat&quot;)
+
+Like links, Images also have a footnote style syntax
+
+![Alt text][id]
+
+With a reference later in the document defining the URL location:
+
+[id]: https://octodex.github.com/images/dojocat.jpg  &quot;The Dojocat&quot;
 
 ![](https://www.google.ru/logo.png)
 ![logo](https://www.google.ru/logo.png)
