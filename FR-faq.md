@@ -30,20 +30,20 @@ Oui. Lors de la création de votre expédition, dans le champ "Type de palette",
 
 **Comment puis-je annuler une expédition et combien ça coûte ?**
 
-Si votre expédition est en cours d’affectation, vous pouvez l’annuler gratuitement depuis la section “Expéditions en cours”. Pour tout autre envoi écrivez à ops.fr@ontruck.com en indiquant la référence et le motif. Selon l’avancement de votre expédition, les coûts suivants seront facturés:
+Si votre expédition est en cours d’affectation, vous pouvez l’annuler gratuitement depuis la section “Expéditions en cours”. Pour tout autre envoi écrivez à ops.fr@ontruck.com en indiquant la référence et le motif. Selon le statut de votre expédition, les coûts suivants seront facturés:
 
-| Progreso                                | Coste |
-|-----------------------------------------|:-----:|
-| Vehículo de camino a origen             |  40%  |
-| Una vez ha llegado el vehículo a origen |  70%  |
-| Una vez la mercancía a sido cargada     | 100%  |
+| Statut                                | Coût |
+|---------------------------------------|:----:|
+| Véhicule sur le lieu de chargement    |  40% |
+| Marchandise chargée                   |  70% |
+| Véhicule sur le lieu de livraison     | 100% |
 
 
 **Quel est le coût d'une immobilisation de véhicule ?**
 
 En cas de potentielle immobilisation nous vous contacterons afin d'essayer de l'éviter ou d'en diminuer la durée. Si nous n'y parvenons pas, les coûts suivants seront facturés:
 
-| Mercancía                       | Tiempo para carga/descarga | Coste por hora |
+| Marchandise                       | Temps de chargement/livraison | Coût par heure |
 |---------------------------------|:--------------------------:|:--------------:|
 | 1-6 palés (o hasta 1.500 Kg)    | 45 min                     | 16€            |
 | 7-14 palés (o hasta 3.500 Kg)   | 60 min                     | 23€            |
