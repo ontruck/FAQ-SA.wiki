@@ -1,36 +1,36 @@
 **Puis-je inviter mes collègues à utiliser l'application ?**
 
-Oui. Dans "Mon compte", sélectionnez "Réglages". Vous y pourrez inviter vos collègues. Une fois ceux-ci enregistrés via le lien qu'ils recevront para email, l'ensemble de votre équipe pourra accédez aux expéditions réalisée par votre entreprise avec Ontruck.
+Oui. Depuis la rubrique "Mon compte", sélectionnez "Réglages". Vous y pourrez inviter vos collègues. Une fois ceux-ci enregistrés via le lien qu'ils recevront para email, l'ensemble de votre équipe pourra accédez aux expéditions réalisée par votre entreprise avec Ontruck.
 
 
-**¿Puedo editar o eliminar una dirección de contactos? (teléfono, dirección, etc.)**
+**Puis-je modifier ou supprimer une adresse d'un contact ? (téléphone, adresse, etc.)**
 
-Sí. Desde "Tu Cuenta", selecciona "Contactos". Ahí puedes editar o eliminar la información de cualquiera de tus contactos.
-
-
-**¿Puedo incluir o editar mi referencia interna en un envío?**
-
-Sí. Haz click en cualquier envío para acceder a los detalles. En la sección "Opciones Adicionales" haz click en "Añade tu referencia interna para este envío". Asegúrate de pulsar "Guardar" para que la referencia interna quede registrada.
+Oui. Depuis la rubrique "Mon Compte", sélectionnez "Contacts". Vous pourrez y modifier ou supprimer les informations de n'importe quel contact.
 
 
-**¿Puedo introducir comentarios o instrucciones para el transportista?**
+**Puis-je inclure ou éditer la référence de mes expédition ?**
 
-Sí. Una vez completada la información del envío, al hacer click en "Continuar"*,* aparecerá un resumen de envío. En el apartado "Opciones adicionales" haz click en "Instrucciones especiales" para añadir comentarios para el transportista. 
-Algunos ejemplos de situaciones que deben indicarse al transportista son los siguientes:
-- Cita fija para la carga o descarga
-- Horario de cierre a mediodía
-- Necesidad de documentación impresa
-- Necesidad de vehículo específico o restricciones de entrada a vehículos
+Oui. Cliquez sur l'expédition de votre choix pour accéder aux détails. Dans la section "Plus d'options" vous pouvez ajouter ou modifier votre référence interne. Assurez-vous de cliquer sur "Enregistrer" une fois terminé.
 
 
-**¿Se puede cotizar bultos especiales?**
+**Puis-je ajouter une consigne spéciale à l'intention du transporteur ?*
 
-Sí. Cuando estés creando un nuevo envío, en el campo "Tipo de palé", selecciona "Especial" e ingresa las dimensiones de tu mercancía. Antes de confirmar tu envío, no dudes en aclarar el tipo de mercancía en el campo "Comentarios".
+Oui. Une fois les informations de l'expédition complétées, lorsque vous cliquez sur "Continuer", un récapitulatif de commande apparaît. Dans la section "Plus d'option" vous pouvez ajouter des commentaires que le transporteur lira ultérieurement.
+Voici quelques exemples de situations à signaler au transporteur:
+- Rendez-vous fixe pour le chargement ou le déchargement
+- Heures de fermeture à midi
+- Besoin de documentation imprimée
+- Besoin d'un véhicule spécifique ou restrictions d'accès aux véhicules
 
 
-**¿Cómo puedo cancelar un envío y qué coste tiene?**
+**Est-il possible d'envoyer des palettes spéciales ?**
 
-Puedes cancelar tu envío sin sobrecoste desde la web siempre y cuando no tenga asignado un transportista. En caso contrario, escribe a ops@ontruck.com, indicando la referencia y el motivo. Según el avance del envío, se aplicarán los costes siguientes:
+Oui. Lors de la création de votre expédition, dans le champ "Type de palette", sélectionnez "Spéciale" et introduisez les dimensions de votre marchandise. Avant de confirmer votre expédition, n'hésitez pas à renseigner le type de marchandise dans le champ "Commentaires".
+
+
+**Comment puis-je annuler une expédition et combien ça coûte ?**
+
+Si votre expédition est en cours d’affectation, vous pouvez l’annuler gratuitement depuis la section “Expéditions en cours”. Pour tout autre envoi écrivez à ops.fr@ontruck.com en indiquant la référence et le motif. Selon l’avancement de votre expédition, les coûts suivants seront facturés:
 
 | Progreso                                | Coste |
 |-----------------------------------------|:-----:|
@@ -39,9 +39,9 @@ Puedes cancelar tu envío sin sobrecoste desde la web siempre y cuando no tenga 
 | Una vez la mercancía a sido cargada     | 100%  |
 
 
-**¿Cuál es el coste de las paralizaciones?**
+**Quel est le coût d'une immobilisation de véhicule ?**
 
-En casos de alta probabilidad de paralización, contactaremos contigo para intentar evitar o minimizar su impacto. Si no fuese posible evitar la paralización, procederemos a aplicar los siguientes cargos extra:
+En cas de potentielle immobilisation nous vous contacterons afin d'essayer de l'éviter ou d'en diminuer la durée. Si nous n'y parvenons pas, les coûts suivants seront facturés:
 
 | Mercancía                       | Tiempo para carga/descarga | Coste por hora |
 |---------------------------------|:--------------------------:|:--------------:|
@@ -51,12 +51,12 @@ En casos de alta probabilidad de paralización, contactaremos contigo para inte
 | 22-33 palés (o hasta 24.000 Kg) | 120 min                    | 36,86€         |
 
 
-**¿Dónde puedo encontrar los términos y condiciones sobre cancelaciones, paralizaciones o extra costes?**
+**Où puis-je lire les conditions générales concernant les annulations, les immobilisations ou les frais supplémentaires?**
 
-Nuestros términos y condiciones están recogidos en el siguiente enlace
+Nos conditions générales sont disponibles sur le lien suivant.
 
 
-**¿Cuál es el proceso para hacer una reclamación de un coste extra?**
+**Quel est le processus pour faire une réclamation en cas de coût supplémentaire ?**
 
-Te enviaremos un correo electrónico informándote de cualquier posible modificación en el coste de un envío. Si tienes alguna duda o reclamación sobre la modificación de coste puedes contestar a dicho correo.
+En cas de modification des coûts de votre expédition, notre équipe vous informera par courrier électronique. Répondez-y si vous avez des doutes ou voulez réaliser une réclamation.
 
