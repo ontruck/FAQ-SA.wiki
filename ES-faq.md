@@ -1,6 +1,6 @@
 **¿Puedo invitar a compañeros de mi empresa a usar Ontruck?**
 
-Sí. Desde la sección "Tu cuenta", selecciona "Contactos". Ahí puedes enviar invitaciones a tus compañeros. Una vez que se registren a través del enlace que recibirán en su correo electrónico, podrán visualizar todos los envíos creados por todos los usuarios que compartáis la misma cuenta de empresa. 
+Sí. Desde la sección "Tu cuenta", selecciona "Ajustes". Ahí puedes enviar invitaciones a tus compañeros. Una vez que se registren a través del enlace que recibirán en su correo electrónico, podrán visualizar todos los envíos creados por todos los usuarios que compartáis la misma cuenta de empresa. 
 
 
 **¿Puedo editar o eliminar una dirección de contactos? (teléfono, dirección, etc.)**
