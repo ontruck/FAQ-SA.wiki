@@ -53,7 +53,7 @@ En casos de alta probabilidad de paralización, contactaremos contigo para inte
 
 **¿Dónde puedo encontrar los términos y condiciones sobre cancelaciones, paralizaciones o extra costes?**
 
-Nuestros términos y condiciones están recogidos en el siguiente enlace
+Nuestros términos y condiciones están recogidos en el siguiente enlace.
 
 
 **¿Cuál es el proceso para hacer una reclamación de un coste extra?**
