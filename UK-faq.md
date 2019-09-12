@@ -32,23 +32,23 @@ Yes. When you are creating a shipment, in the field "Pallet type", select "Custo
 
 You can cancel your load on the web, without extra cost, as long as there is no carrier assigned. Otherwise, write to ops.uk@ontruck.com, indicating the reference and the reason. Depending on your shipment status, we will charge you the following costs:
 
-| Progreso                                | Coste |
-|-----------------------------------------|:-----:|
-| Vehículo de camino a origen             |  40%  |
-| Una vez ha llegado el vehículo a origen |  70%  |
-| Una vez la mercancía a sido cargada     | 100%  |
+| Status                        | Cost |
+|-------------------------------|:----:|
+| Vehicle at collection point   |  40% |
+| Vehicle loaded                |  70% |
+| Vehicle at delivery point     | 100% |
 
 
 **How much does a standstill cost?**
 
 In case of potential standstill we will contact you to try to avoid it or limit its length. If a standstill eventually occurs, then we will charge you the following costs:
 
-| Mercancía                       | Tiempo para carga/descarga | Coste por hora |
-|---------------------------------|:--------------------------:|:--------------:|
-| 1-6 palés (o hasta 1.500 Kg)    | 45 min                     | 16€            |
-| 7-14 palés (o hasta 3.500 Kg)   | 60 min                     | 23€            |
-| 15-21 palés (o hasta 10.000 Kg) | 90 min                     | 35,86€         |
-| 22-33 palés (o hasta 24.000 Kg) | 120 min                    | 36,86€         |
+| Merchandise                        | Load/Unload time | Cost per hour |
+|------------------------------------|:----------------:|:-------------:|
+| 1-4 pallets (or up to 1200 Kg)     | 45 min           | £15 + VAT     |
+| 5-10 pallets (or up to 2500 Kg)    | 60 min           | £20 + VAT     |
+| 11-16 pallets (or up to 12000 Kg)  | 90 min           | £25 + VAT     |
+| 17-26 pallets (or up to 24000 Kg)  | 120 min          | £30 + VAT     |
 
 
 **Where can I find the terms and conditions about cancellations, standstills or extra costs?**
