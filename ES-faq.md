@@ -2,6 +2,20 @@
 
 Sí, desde la sección "Tu cuenta" **puedes enviar invitaciones a tus compañeros. Una vez que se registren a través del enlace que recibirán en su correo electrónico, podrán visualizar todos los envíos creados por todos los usuarios que compartáis la misma cuenta de empresa. 
 
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+asd
+
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
+
 **¿Puedo editar o eliminar una dirección de contactos? (teléfono, dirección de puntos de recogida o descarga, etc.)**
 
 Sí. Desde "Tu Cuenta", selecciona "Contactos". Desde ahí puedes editar o eliminar la información de cualquiera de tus contactos. 
