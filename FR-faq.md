@@ -41,9 +41,9 @@ Si votre expédition est en cours d’affectation, vous pouvez l’annuler gratu
 
 **Quel est le coût d'une immobilisation de véhicule ?**
 
-En cas de potentielle immobilisation nous vous contacterons afin d'essayer de l'éviter ou d'en diminuer la durée. Si nous n'y parvenons pas, les prix suivants seront facturés:
+En cas de potentielle immobilisation nous vous contacterons afin d'essayer de l'éviter ou d'en diminuer la durée. Si nous n'y parvenons pas, les coûts suivants seront facturés:
 
-| Nombre de palettes	               | Temps max. chargement/déchargement | Temps. max. immobilisation | Prix (hors TVA) |
+| Nombre de palettes	               | Temps max. chargement/déchargement | Temps. max. immobilisation | Coût (hors TVA) |
 |--------------------------------------|:----------------------------------:|:--------------------------:|:-----------------:|
 | 1-6 palettes (ou < 1 500 kg)         | 45 min                             | 90 min                     | 20€/heure  |
 | Jusqu'a 14 palettes (ou < 3 500 kg)  | 60 min                             | 120 min                    | 25€/heure  |
