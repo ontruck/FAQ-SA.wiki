@@ -41,14 +41,14 @@ Si votre expédition est en cours d’affectation, vous pouvez l’annuler gratu
 
 **Quel est le coût d'une immobilisation de véhicule ?**
 
-En cas de potentielle immobilisation nous vous contacterons afin d'essayer de l'éviter ou d'en diminuer la durée. Si nous n'y parvenons pas, les coûts suivants seront facturés:
+En cas de potentielle immobilisation nous vous contacterons afin d'essayer de l'éviter ou d'en diminuer la durée. Si nous n'y parvenons pas, les prix suivants seront facturés:
 
-| Marchandise                       | Temps de chargement/livraison | Coût par heure |
-|---------------------------------|:--------------------------:|:--------------:|
-| 1-6 palés (o hasta 1.500 Kg)    | 45 min                     | 16€            |
-| 7-14 palés (o hasta 3.500 Kg)   | 60 min                     | 23€            |
-| 15-21 palés (o hasta 10.000 Kg) | 90 min                     | 35,86€         |
-| 22-33 palés (o hasta 24.000 Kg) | 120 min                    | 36,86€         |
+| Nombre de palettes	               | Temps max. chargement/déchargement | Temps. max. immobilisation | Prix (hors TVA) |
+|--------------------------------------|:----------------------------------:|:--------------------------:|:-----------------:|
+| 1-6 palettes (ou < 1 500 kg)         | 45 min                             | 90 min                     | 20€/heure  |
+| Jusqu'a 14 palettes (ou < 3 500 kg)  | 60 min                             | 120 min                    | 25€/heure  |
+| Jusqu'a 21 palettes (ou < 10 000 kg) | 90 min                             | 180 min                    | 30€/heure  |
+| Jusqu'a 33 palettes (ou < 24 000 kg) | 120 min                            | 240 min                    | 35€/heure  |
 
 
 **Où puis-je lire les conditions générales concernant les annulations, les immobilisations ou les frais supplémentaires?**
