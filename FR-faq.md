@@ -13,7 +13,7 @@ Oui. Depuis la rubrique "Mon Compte", sélectionnez "Contacts". Vous pourrez y m
 Oui. Cliquez sur l'expédition de votre choix pour accéder aux détails. Dans la section "Plus d'options" vous pouvez ajouter ou modifier votre référence interne. Assurez-vous de cliquer sur "Enregistrer" une fois terminé.
 
 
-**Puis-je ajouter une consigne spéciale à l'intention du transporteur ?*
+**Puis-je ajouter une consigne spéciale à l'intention du transporteur ?**
 
 Oui. Une fois les informations de l'expédition complétées, lorsque vous cliquez sur "Continuer", un récapitulatif de commande apparaît. Dans la section "Plus d'option" vous pouvez ajouter des commentaires que le transporteur lira ultérieurement.
 Voici quelques exemples de situations à signaler au transporteur:
