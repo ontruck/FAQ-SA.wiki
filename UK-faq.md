@@ -43,12 +43,12 @@ You can cancel your load on the web, without extra cost, as long as there is no 
 
 In case of potential standstill we will contact you to try to avoid it or limit its length. If a standstill eventually occurs, then we will charge you the following costs:
 
-| Merchandise                        | Load/Unload time | Cost per hour |
-|------------------------------------|:----------------:|:-------------:|
-| 1-4 pallets (or up to 1200 Kg)     | 45 min           | £15 + VAT     |
-| 5-10 pallets (or up to 2500 Kg)    | 60 min           | £20 + VAT     |
-| 11-16 pallets (or up to 12000 Kg)  | 90 min           | £25 + VAT     |
-| 17-26 pallets (or up to 24000 Kg)  | 120 min          | £30 + VAT     |
+| Merchandise                                 | Load/Unload time | Cost per hour |
+|---------------------------------------------|:----------------:|:-------------:|
+| 1-4 standard pallets (or up to 1200 Kg)     | 30 min           | £20 + VAT     |
+| 5-10 standard pallets (or up to 2500 Kg)    | 45 min           | £25 + VAT     |
+| 11-16 standard pallets (or up to 12000 Kg)  | 60 min           | £30 + VAT     |
+| 17-26 standard pallets (or up to 26000 Kg)  | 60 min           | £35 + VAT     |
 
 
 **Where can I find the terms and conditions about cancellations, standstills or extra costs?**
