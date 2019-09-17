@@ -30,7 +30,7 @@ Oui. Lors de la création de votre expédition, dans le champ "Type de palette",
 
 **Comment puis-je annuler une expédition et combien ça coûte ?**
 
-Si votre expédition est en cours d’affectation, vous pouvez l’annuler gratuitement depuis la section “Expéditions en cours”. Pour tout autre envoi écrivez à ops.fr@ontruck.com en indiquant la référence et le motif. Selon le statut de votre expédition, les coûts suivants seront facturés:
+Si votre expédition est en cours d’affectation, vous pouvez l’annuler gratuitement depuis la section “Expéditions en cours”. Pour tout autre envoi écrivez à expeditions@ontruck.com en indiquant la référence et le motif. Selon le statut de votre expédition, les coûts suivants seront facturés:
 
 | Statut                                | Coût |
 |---------------------------------------|:----:|
