@@ -34,9 +34,9 @@ Si votre expédition est en cours d’affectation, vous pouvez l’annuler gratu
 
 | Statut                                | Coût |
 |---------------------------------------|:----:|
-| Véhicule sur le lieu de chargement    |  40% |
-| Marchandise chargée                   |  70% |
-| Véhicule sur le lieu de livraison     | 100% |
+| Véhicule en route                     |  40% |
+| Véhicule sur le lieu de chargement    |  70% |
+| Marchandise chargée                   | 100% |
 
 
 **Quel est le coût d'une immobilisation de véhicule ?**
