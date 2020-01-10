@@ -53,10 +53,10 @@ In case of potential standstill we will contact you to try to avoid it or limit 
 
 **Where can I find the terms and conditions about cancellations, standstills or extra costs?**
 
-You can find our terms and conditions in the following link.
+You can find our terms and conditions in the following [link](https://www.ontruck.com/uk/conditions/shippers/).
 
 
 **What is the process to make a claim for an extra cost?**
 
-In case of cost modifications our team will inform you by email. Just reply if you have some question or want to make a claim.
+In case of cost modifications, our team will inform you by email. Just reply if you have some questions or want to make a claim.
 
