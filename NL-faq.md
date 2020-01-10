@@ -14,12 +14,15 @@ Ja. Zodra de verzendgegevens zijn ingevuld en u op Doorgaan klikt, verschijnt ee
 Ja. Wanneer je een zending aan het maken bent, selecteer je 'Aangepast' in het veld 'Pallettype' en voer je de omvang van je zending in. Aarzel niet om voordat je de zending bevestigt, het type goederen te beschrijven in het veld 'Opmerkingen'.
 **Hoe kan ik een zending annuleren en hoeveel kost dat?**
 Je kunt je lading zonder extra kosten op het web annuleren, zolang er geen vervoerder is toegewezen. Anders kun je schrijven naar chat.nl@ontruck.com, met vermelding van de referentie en de reden. Afhankelijk van de status van je zending brengen we de volgende kosten in rekening:
+
 | Status                                             | Kosten |
 |----------------------------------------------------|:------:|
 | Voertuig bij ophaalpunt                            |   40%  |
 | Zodra het voertuig is aangekomen bij de laadplaats |   70%  |
 | Zodra de goederen zijn geladen                     |  100%  |
+
 **Hoeveel kost een stilstand?**
+
 Mocht je stil komen te staan, dan nemen we contact met je op om dit te vermijden of de duur te beperken. Wanneer er uiteindelijk toch sprake is van een stilstand, brengen we de volgende kosten in rekening:
 | Goederen                       | Kosten per uur |
 |---------------------------------|:--------------------------:|
