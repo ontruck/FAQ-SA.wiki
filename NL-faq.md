@@ -45,4 +45,4 @@ Mocht je stil komen te staan, dan nemen we contact met je op om dit te vermijden
 
 **Waar vind ik de voorwaarden voor annuleringen, stilstand of extra kosten?**
 
-Klik op de volgende link voor onze algemene voorwaarden.
+Klik op de volgende [link](https://www.ontruck.com/nl/algemene_voorwaarden/) voor onze algemene voorwaarden.
