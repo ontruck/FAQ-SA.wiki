@@ -5,7 +5,7 @@ Sí. Desde la sección "Tu cuenta", selecciona "Ajustes". Ahí puedes enviar inv
 
 **¿Puedo editar o eliminar una dirección de contactos? (teléfono, dirección, etc.)**
 
-Sí. Desde "Tu Cuenta", selecciona "Contactos". Ahí puedes editar o eliminar la información de cualquiera de tus contactos.
+Sí. Desde "Tu Cuenta", selecciona "Contactos". Ahí puedes editar o eliminar la información de cualquiera de de tus contactos.
 
 
 **¿Puedo incluir o editar mi referencia interna en un envío?**
