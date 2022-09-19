@@ -53,7 +53,7 @@ En cas de potentielle immobilisation nous vous contacterons afin d'essayer de l'
 
 **Où puis-je lire les conditions générales concernant les annulations, les immobilisations ou les frais supplémentaires?**
 
-Nos conditions générales sont disponibles sur le lien [suivant](https://www.ontruck.com/fr/conditions/expediteurs/).
+Nos conditions générales sont disponibles sur le lien [suivant](https://www.ontruck.com/fr/termes-et-conditions/).
 
 
 **Quel est le processus pour faire une réclamation en cas de coût supplémentaire ?**
