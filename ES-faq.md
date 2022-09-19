@@ -43,25 +43,15 @@ Puedes cancelar tu envío sin sobrecoste desde la web siempre y cuando no tenga 
 
 En casos de alta probabilidad de paralización, contactaremos contigo para intentar evitar o minimizar su impacto. Si no fuese posible evitar la paralización, procederemos a aplicar los siguientes cargos extra:
 
-| Mercancía                       | Tiempo para carga/descarga | Coste por hora |
-|---------------------------------|:--------------------------:|:--------------:|
-| 1-6 palés (o hasta 1.500 Kg)    | 45 min                     | 16€            |
-| 7-14 palés (o hasta 3.500 Kg)   | 60 min                     | 23€            |
-| 15-21 palés (o hasta 10.000 Kg) | 90 min                     | 35,86€         |
-| 22-33 palés (o hasta 24.000 Kg) | 120 min                    | 36,86€         |
-
-| N. Pallets                                                                                             | Cómputo tiempo de paralización                                                                          | Extra (sin IVA)                                                                                |
-|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| 1 - 6 palets o < 1500kg 
-7 - 14 palets o < 3500kg 
-15 – 21 palets o < 10000kg 
-22 - 33 palets o < 24000kg | A partir de la primera hora de paralización y con un máximo diario de indemnización de diez (10) horas. | Importe equivalente a dos, dos (2,2) veces el IPREM(*1) diario/hora o fracción de paralización |
+| Mercancía                                                                                                  | Cómputo tiempo de paralización                                                                              | Extra (sin IVA)                                                                                    |
+|-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| 1 - 6 palets o < 1500kg<br>7 - 14 palets o < 3500kg<br>15 – 21 palets o <1 0000kg<br>22 - 33 palets o < 24000kg | A partir de la primera hora de paralización <br>y con un máximo diario de indemnización de diez (10) horas | Importe equivalente a dos, dos (2,2) <br>veces el IPREM(*1) diario/hora o fracción de paralización |
 
 
 | Días extra de paralización              | Importe a abonar (sin IVA)                                                             |
 |-----------------------------------------|----------------------------------------------------------------------------------------|
 | Segundo día de paralización             | Importe equivalente para el primer día incrementado en un veinticinco (25%) por ciento |
-| Tercer día de paralización y siguientes | Importe equivalente para el primer día incrementado en un cincuenta (50%) por ciento.  |
+| Tercer día de paralización y siguientes | Importe equivalente para el primer día incrementado en un cincuenta (50%) por ciento  |
 
 
 **¿Dónde puedo encontrar los términos y condiciones sobre cancelaciones, paralizaciones o extra costes?**
