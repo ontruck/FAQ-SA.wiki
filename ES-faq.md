@@ -43,9 +43,9 @@ Puedes cancelar tu envío sin sobrecoste desde la web siempre y cuando no tenga 
 
 En casos de alta probabilidad de paralización, contactaremos contigo para intentar evitar o minimizar su impacto. Si no fuese posible evitar la paralización, procederemos a aplicar los siguientes cargos extra:
 
-| Mercancía                                                                                                  | Cómputo tiempo de paralización                                                                              | Extra (sin IVA)                                                                                    |
-|-------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| 1 - 6 palets o < 1500kg<br>7 - 14 palets o < 3500kg<br>15 – 21 palets o <1 0000kg<br>22 - 33 palets o < 24000kg | A partir de la primera hora de paralización <br>y con un máximo diario de indemnización de diez (10) horas | Importe equivalente a dos, dos (2,2) <br>veces el IPREM(*1) diario/hora o fracción de paralización |
+| Cómputo tiempo de paralización                                                                          | Extra (sin IVA)                                                                                |
+|---------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| A partir de la primera hora de paralización y con un máximo diario de indemnización de diez (10) horas. | Importe equivalente a dos, dos (2,2) veces el IPREM(*1) diario/hora o fracción de paralización |
 
 
 | Días extra de paralización              | Importe a abonar (sin IVA)                                                             |
