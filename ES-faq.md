@@ -52,7 +52,10 @@ En casos de alta probabilidad de paralización, contactaremos contigo para inte
 
 | N. Pallets                                                                                             | Cómputo tiempo de paralización                                                                          | Extra (sin IVA)                                                                                |
 |--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| 1 - 6 palets o < 1500kg 7 - 14 palets o < 3500kg 15 – 21 palets o < 10000kg 22 - 33 palets o < 24000kg | A partir de la primera hora de paralización y con un máximo diario de indemnización de diez (10) horas. | Importe equivalente a dos, dos (2,2) veces el IPREM(*1) diario/hora o fracción de paralización |
+| 1 - 6 palets o < 1500kg 
+7 - 14 palets o < 3500kg 
+15 – 21 palets o < 10000kg 
+22 - 33 palets o < 24000kg | A partir de la primera hora de paralización y con un máximo diario de indemnización de diez (10) horas. | Importe equivalente a dos, dos (2,2) veces el IPREM(*1) diario/hora o fracción de paralización |
 
 
 | Días extra de paralización              | Importe a abonar (sin IVA)                                                             |
