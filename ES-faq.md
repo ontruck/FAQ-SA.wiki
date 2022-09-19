@@ -48,6 +48,7 @@ En casos de alta probabilidad de paralización, contactaremos contigo para inte
 | A partir de la primera hora de paralización y con un máximo diario de indemnización de diez (10) horas. | Importe equivalente a dos, dos (2,2) veces el IPREM(*1) diario/hora o fracción de paralización |
 
 
+
 | Días extra de paralización              | Importe a abonar (sin IVA)                                                             |
 |-----------------------------------------|----------------------------------------------------------------------------------------|
 | Segundo día de paralización             | Importe equivalente para el primer día incrementado en un veinticinco (25%) por ciento |
