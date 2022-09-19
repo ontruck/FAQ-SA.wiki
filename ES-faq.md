@@ -53,7 +53,7 @@ En casos de alta probabilidad de paralización, contactaremos contigo para inte
 
 **¿Dónde puedo encontrar los términos y condiciones sobre cancelaciones, paralizaciones o extra costes?**
 
-Nuestros términos y condiciones están recogidos en el siguiente [enlace](https://www.ontruck.com/es/condiciones/cargadores/).
+Nuestros términos y condiciones están recogidos en el siguiente [enlace](https://www.ontruck.com/es/empresas/terminos-condiciones-cargadores).
 
 
 **¿Cuál es el proceso para hacer una reclamación de un coste extra?**
