@@ -23,9 +23,15 @@ Algunos ejemplos de situaciones que deben indicarse al transportista son los sig
 - Necesidad de vehículo específico o restricciones de entrada a vehículos
 
 
-**¿Se puede cotizar bultos especiales?**
+**¿Qué tipo de mercancía puedo transportar con Ontruck?**
 
-Sí. Cuando estés creando un nuevo envío, en el campo "Tipo de palé", selecciona "Especial" e ingresa las dimensiones de tu mercancía. Antes de confirmar tu envío, no dudes en aclarar el tipo de mercancía en el campo "Comentarios".
+En Ontruck transportamos:
+- Mercancía paletizada con palés europeos, americanos y especiales.
+- Mercancía sin paletizar: bultos grandes y/o paquetes.
+
+Cuando añadas la carga en la web, podrás especificar qué tipo de mercancía es, especialmente cuando se trate de bultos no estándar o paquetes.
+No movemos mercancía peligrosa (ADR), refrigerada ni a granel.
+
 
 
 **¿Cómo puedo cancelar un envío y qué coste tiene?**
