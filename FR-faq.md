@@ -23,9 +23,15 @@ Voici quelques exemples de situations à signaler au transporteur:
 - Besoin d'un véhicule spécifique ou restrictions d'accès aux véhicules
 
 
-**Est-il possible d'envoyer des palettes spéciales ?**
+**Quel type de marchandises puis-je transporter avec Ontruck ?**
 
-Oui. Lors de la création de votre expédition, dans le champ "Type de palette", sélectionnez "Spéciale" et introduisez les dimensions de votre marchandise. Avant de confirmer votre expédition, n'hésitez pas à renseigner le type de marchandise dans le champ "Commentaires".
+Chez Ontruck, nous transportons:
+- Des marchandises palettisées avec des palettes européennes, américaines et spéciales.
+- Marchandises non palettisées : vrac et/ou colis.
+
+Lorsque vous ajoutez l’expédition sur le site web, vous pouvez préciser de quel type de marchandises il s'agit, en particulier dans le cas de colis ou de marchandises en vrac.
+
+Nous ne transportons pas de marchandises dangereuses (ADR), réfrigérées ou en vrac.
 
 
 **Comment puis-je annuler une expédition et combien ça coûte ?**
